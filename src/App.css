@@ -14,7 +14,7 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: #fa67bd;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -25,7 +25,7 @@
 }
 
 .App-link {
-  color: #61dafb;
+  color: #92e3fa;
 }
 
 @keyframes App-logo-spin {
@@ -35,4 +35,23 @@
   to {
     transform: rotate(360deg);
   }
+}
+.const-styles {
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f543c8;
+    padding: 10px 20px;
+    color: white;
+  }
+}
+  .logo {
+    margin: 20
+  }
+  .menu {
+    list-style-type:none;
+    display:flex ;
+    gap: 20px;
+  
 }
